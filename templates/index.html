@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Titanic Survival Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Titanic Survival Prediction</h1>
+        <form action="/predict" method="POST">
+            <label for="pclass">Passenger Class:</label>
+            <select name="pclass" id="pclass">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+            </select>
+
+            <label for="age">Age:</label>
+            <input type="number" name="age" id="age" min="0" max="100" required>
+
+            <label for="fare">Fare:</label>
+            <input type="number" name="fare" id="fare" min="0" step="0.01" required>
+
+            <label for="sex">Sex:</label>
+            <select name="sex" id="sex">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+
+            <label for="embarked">Port of Embarkation:</label>
+            <select name="embarked" id="embarked">
+                <option value="C">Cherbourg (C)</option>
+                <option value="Q">Queenstown (Q)</option>
+                <option value="S">Southampton (S)</option>
+            </select>
+
+            <button type="submit">Predict Survival</button>
+        </form>
+
+        {% if prediction %}
+            <div class="result">
+                <h2>Prediction Result:</h2>
+                <p>{{ prediction }}</p>
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>
