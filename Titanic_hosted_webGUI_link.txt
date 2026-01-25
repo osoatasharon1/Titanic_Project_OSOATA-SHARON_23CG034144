@@ -1,0 +1,11 @@
+Name : OSOATA SHARON
+
+Matric Number: 23CG034144
+
+Machine Learning Algorithm Used: Random Forest Classifier
+
+Model persistence method used: Joblib 
+
+Live URL of the hosted application : https://titanic-project-osoata-sharon-23cg034144.onrender.com
+
+GitHub repository link: https://github.com/osoatasharon1/Titanic_Project_OSOATA-SHARON_23CG034144
